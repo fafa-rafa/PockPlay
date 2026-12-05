@@ -48,7 +48,7 @@ Full diagrams, including a 3 W IR LED setup, are in [docs/wiring.md](docs/wiring
 
 ## Flash a release
 
-1. Download `PockPlay_V2_1.ino.merged.bin` from the [Releases](../../releases) page.
+1. Download `V2.1.ino` from the [Releases](../../releases) page.
 2. Open a web flasher in Chrome or Edge (for example the Adafruit ESP Web Tools page) and connect the board.
 3. Flash the file at address **`0x0`**.
 
@@ -65,7 +65,7 @@ If it can't connect, hold **BOOT** while plugging in USB.
 
 1. Install the Arduino IDE and the **ESP32 core 3.x**.
 2. Install the libraries **Adafruit SSD1306** and **Adafruit GFX**.
-3. Open `PockPlay_V2_1/PockPlay_V2_1.ino`, choose **ESP32C3 Dev Module** and upload.
+3. Open `V2.1.ino`, choose **ESP32C3 Dev Module** and upload.
 
 ## Controls
 
